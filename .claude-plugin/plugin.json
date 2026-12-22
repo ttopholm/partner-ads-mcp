@@ -4,6 +4,7 @@
   "description": "Læs saldo, indtjening, salg, klik og programmer fra din affiliate-konto hos Partner-ads.",
   "author": { "name": "ttopholm" },
   "repository": "https://github.com/ttopholm/partner-ads-mcp",
+  "license": "MIT",
   "userConfig": {
     "api_key": {
       "type": "string",
