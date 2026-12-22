@@ -1,0 +1,12 @@
+{
+  "name": "partner-ads-mcp",
+  "description": "MCP-server til Partner-ads",
+  "owner": { "name": "ttopholm" },
+  "plugins": [
+    {
+      "name": "partner-ads",
+      "source": "./",
+      "description": "Læs saldo, indtjening, salg, klik og programmer fra din affiliate-konto hos Partner-ads."
+    }
+  ]
+}

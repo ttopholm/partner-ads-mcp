@@ -1,0 +1,23 @@
+{
+  "name": "partner-ads",
+  "version": "1.0.0",
+  "description": "Læs saldo, indtjening, salg, klik og programmer fra din affiliate-konto hos Partner-ads.",
+  "author": { "name": "ttopholm" },
+  "repository": "https://github.com/ttopholm/partner-ads-mcp",
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "Partner-ads nøgle",
+      "description": "Din unikke key fra Dataudtræk / API på partner-ads.com",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "partner-ads": {
+      "command": "uv",
+      "args": ["run", "--script", "${CLAUDE_PLUGIN_ROOT}/partner_ads_mcp.py"],
+      "env": { "PARTNER_ADS_KEY": "${user_config.api_key}" }
+    }
+  }
+}
